@@ -1,4 +1,16 @@
-# HireHub – Job Portal & Applicant Tracking System
+## API Documentation
+
+After starting the application, access Swagger UI:
+
+[**http://localhost:8083/swagger-ui/index.html**](http://localhost:8083/swagger-ui/index.html)
+
+OpenAPI specification:
+
+[**http://localhost:8083/v3/api-docs**](http://localhost:8083/v3/api-docs)
+
+Use the Swagger Authorize option to provide a valid JWT Bearer token when accessing secured endpoints.
+
+![HireHub Swagger API Documentation](hirehub-swagger.png)# HireHub – Job Portal & Applicant Tracking System
 
 A backend REST API application built using **Java and Spring Boot** that connects job seekers with recruiters. HireHub provides a centralized platform for managing companies, job postings, candidate profiles, and job applications.
 
